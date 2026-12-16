@@ -1,0 +1,148 @@
+{
+  "version": "site-v5",
+  "generated": "2026-12-16",
+  "notes": "历史界面用于展示操作，画廊照片用于介绍各工具。仿色实际导出见 site-v4 素材清单。",
+  "assets": {
+    "mac-zh.webp": {
+      "source": "Awaking/outputs/app-store/1.2.7/mac-zh-capture-2026-11-29-v6/raw-real-ui/01-editor-window.png",
+      "purpose": "Mac 编辑器原始窗口；原始界面素材按官网 V5 规格导出",
+      "history": "历史版本 1.2.7，统一 2400px 宽 WebP",
+      "width": 2400,
+      "height": 1503,
+      "bytes": 427240,
+      "sha256": "1c05ad3a9c1db44a3e4d14a70455b33cb6b6462f54ca352aa7c40273022cc442"
+    },
+    "mac-en.webp": {
+      "source": "Awaking/outputs/app-store/1.2.7/mac-en-capture-2026-11-29-v3/raw-real-ui/01-editor-window.png",
+      "purpose": "Mac 编辑器原始窗口；原始界面素材按官网 V5 规格导出",
+      "history": "历史版本 1.2.7，统一 2400px 宽 WebP",
+      "width": 2400,
+      "height": 1503,
+      "bytes": 432658,
+      "sha256": "0f1fca450e607f0ef09c6734620e7844116666a8af36009ae22786c81f87edfe"
+    },
+    "ipad-zh.webp": {
+      "source": [
+        "Awaking/outputs/app-store/1.2.5/landscape-2026-11-01-v3/assets/ipad-frame.png",
+        "Awaking/outputs/app-store/1.2.5/landscape-2026-11-01-v3/raw-real-ui/ipad/zh-Hans/04-filter-stack.png"
+      ],
+      "purpose": "原生 iPad 设备框与滤镜堆栈界面组合；无重绘调色",
+      "history": "历史版本 1.2.5，输出 1452px 宽 WebP",
+      "width": 1452,
+      "height": 1114,
+      "bytes": 303364,
+      "sha256": "aedfdb7b5b9a527d348f57a57b009578e74f1167301000b6b4e4f3ecd3b125ac"
+    },
+    "ipad-en.webp": {
+      "source": [
+        "Awaking/outputs/app-store/1.2.5/landscape-2026-11-01-v3/assets/ipad-frame.png",
+        "Awaking/outputs/app-store/1.2.5/landscape-2026-11-01-v3/raw-real-ui/ipad/en-US/04-filter-stack.png"
+      ],
+      "purpose": "原生 iPad 设备框与滤镜堆栈界面组合；无重绘调色",
+      "history": "历史版本 1.2.5，输出 1452px 宽 WebP",
+      "width": 1452,
+      "height": 1114,
+      "bytes": 304194,
+      "sha256": "ce6a62b96c78fa3a8f662d7a7160d835fa2464ef959256e75e8815ab0d83cc5c"
+    },
+    "filter.webp": {
+      "source": "Awaking/outputs/images/color_reference_shoreline_touch.jpg",
+      "purpose": "工具画廊示例照片，非编辑结果",
+      "history": "使用原有工作区图片，保留比例并转为 WebP",
+      "width": 768,
+      "height": 1024,
+      "bytes": 124294,
+      "sha256": "6373f878b56a2d5331e4227f2ffa2dadf89712ac53ceba70b39810993abd78b2"
+    },
+    "preset.webp": {
+      "source": "Awaking/outputs/images/visual_template_reference_vermilion_coat.jpg",
+      "purpose": "工具画廊示例照片，非编辑结果",
+      "history": "使用原有工作区图片，保留比例并转为 WebP",
+      "width": 682,
+      "height": 1024,
+      "bytes": 45632,
+      "sha256": "c5ddbe412dfcae33e35e2df9ec8b87f0f04f3cd3d7a7faf2637354129ee24fed"
+    },
+    "mask.webp": {
+      "source": "Awaking/outputs/images/visual_template_reference_coral_dress.jpg",
+      "purpose": "工具画廊示例照片，非编辑结果",
+      "history": "使用原有工作区图片，保留比例并转为 WebP",
+      "width": 472,
+      "height": 1024,
+      "bytes": 121700,
+      "sha256": "3c943b82ff7937ed1358a814040414096336d5dd2c9f625586178d864d575456"
+    },
+    "layer.webp": {
+      "source": "Awaking/outputs/images/visual_template_reference_apricot_salt.jpg",
+      "purpose": "工具画廊示例照片，非编辑结果",
+      "history": "使用原有工作区图片，保留比例并转为 WebP",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 201002,
+      "sha256": "a62bfd6bba77b1adcb951c4d622d22a4e9a17fd5f186d8086fe2dac90d0355c5"
+    },
+    "water.webp": {
+      "source": "Awaking/outputs/images/color_reference_poolside_citrus.jpg",
+      "purpose": "官网水纹背景，取原始照片上方 768x236 水面区域",
+      "history": "首页仿色章节水纹背景，取上方水面区域。",
+      "width": 768,
+      "height": 236,
+      "bytes": 22186,
+      "sha256": "86803faa4966c59df07be88857560ce7054ace6c099b6aca9c0fbbabeb48380c"
+    },
+    "mac-zh-small.webp": {
+      "source": "mac-zh.webp",
+      "purpose": "官网响应式缩略图",
+      "history": "从对应 WebP 等比缩至 1200px 宽",
+      "width": 1200,
+      "height": 752,
+      "bytes": 110568,
+      "sha256": "6292c0a5e0f8173ac8068899d92c6e45e34bebae0c21c7f5293ce9083b5fc817"
+    },
+    "mac-en-small.webp": {
+      "source": "mac-en.webp",
+      "purpose": "官网响应式缩略图",
+      "history": "从对应 WebP 等比缩至 1200px 宽",
+      "width": 1200,
+      "height": 752,
+      "bytes": 112946,
+      "sha256": "4d4d0b1ecff74712756208a0314da41c9681708068203361ba1e45ed6dcdcb9e"
+    },
+    "ipad-zh-small.webp": {
+      "source": "ipad-zh.webp",
+      "purpose": "官网响应式缩略图",
+      "history": "从对应 WebP 等比缩至 800px 宽",
+      "width": 800,
+      "height": 614,
+      "bytes": 77524,
+      "sha256": "ff71da703d4efd4cf58e1aae62f5c1c76158250b0ff7ae288adc0e670a9e1ea2"
+    },
+    "ipad-en-small.webp": {
+      "source": "ipad-en.webp",
+      "purpose": "官网响应式缩略图",
+      "history": "从对应 WebP 等比缩至 800px 宽",
+      "width": 800,
+      "height": 614,
+      "bytes": 78248,
+      "sha256": "4fd62e2a11c5d04deee2e24b82ee5ba2cdc031aeedf84ad5f17e4a33eaf93a9d"
+    },
+    "mac-match-zh.webp": {
+      "source": "Awaking/outputs/app-store/1.2.7/mac-zh-capture-2026-11-29-v6/raw-real-ui/02-color-match-window.png",
+      "purpose": "仿色指南的实际 Mac 窗口",
+      "history": "Awaking 1.2.7，保留完整窗口并等比压缩",
+      "width": 1800,
+      "height": 1127,
+      "bytes": 187254,
+      "sha256": "69f67be03a74fb0e98f56dc8ad0229920bc2051efe217ceee6ff7842707a569d"
+    },
+    "mac-match-en.webp": {
+      "source": "Awaking/outputs/app-store/1.2.7/mac-en-capture-2026-11-29-v3/raw-real-ui/02-color-match-window.png",
+      "purpose": "仿色指南的实际 Mac 窗口",
+      "history": "Awaking 1.2.7，保留完整窗口并等比压缩",
+      "width": 1800,
+      "height": 1127,
+      "bytes": 189452,
+      "sha256": "07cf88e3f15dd3c3c2b4c9729f7182ff1694b72d6cc1618e7626a557ad701dd5"
+    }
+  }
+}

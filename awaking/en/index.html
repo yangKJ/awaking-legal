@@ -1,74 +1,221 @@
 <!doctype html>
-<html lang="en" data-type="software" data-motion>
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Awaking · Reference color matching and photo editing</title>
-  <meta name="description" content="Borrow color and tone from a reference photo with Awaking, adjust their strength, and refine masks, brushes, layers, and composition. See actual exports, iPhone and Duo interfaces, and practical guides." />
+  <meta name="description" content="Edit photos on iPhone, iPhone Duo, iPad and Mac. Match the colors of a reference, set the strength and refine your work with masks and layers." />
   <meta name="page-type" content="software" />
   <meta name="site-kind" content="software" />
-  <meta name="theme-color" content="#121315" />
   <meta name="apple-itunes-app" content="app-id=6760924133" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Awaking" />
   <meta property="og:title" content="Awaking · Reference color matching and photo editing" />
-  <meta property="og:description" content="Borrow color and tone from a reference photo with Awaking, adjust their strength, and refine masks, brushes, layers, and composition. See actual exports, iPhone and Duo interfaces, and practical guides." />
+  <meta property="og:description" content="Edit photos on iPhone, iPhone Duo, iPad and Mac. Match the colors of a reference, set the strength and refine your work with masks and layers." />
   <meta property="og:url" content="https://awakingapp.com/awaking/en/" />
-  <meta property="og:image" content="https://awakingapp.com/awaking/assets/site-v2/hero-coast.webp" />
+  <meta property="og:image" content="https://awakingapp.com/awaking/assets/site-v2/work-portrait.webp" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://awakingapp.com/awaking/en/" />
   <link rel="alternate" hreflang="zh-Hans" href="https://awakingapp.com/awaking/zh/" />
   <link rel="alternate" hreflang="en" href="https://awakingapp.com/awaking/en/" />
   <link rel="alternate" hreflang="x-default" href="https://awakingapp.com/awaking/en/" />
-  <link rel="icon" href="../assets/app-icon-192.png?v=20261115" />
-  <link rel="apple-touch-icon" href="../assets/app-icon-192.png?v=20261115" />
-  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/archivo-latin.woff2" crossorigin />
-  <link rel="preload" as="image" href="../assets/site-v2/hero-coast.webp" media="(min-width: 701px)" fetchpriority="high" />
-  <link rel="preload" as="image" href="../assets/site-v2/hero-coast-mobile.webp" media="(max-width: 700px)" fetchpriority="high" />
-  <link rel="stylesheet" href="../shared/home-v3.css?v=20261120-duo" />
-  <link rel="stylesheet" href="../assets/vendor/taste-motion/motion.css" />
-  <script>document.documentElement.classList.add("m-enter");setTimeout(()=>document.documentElement.classList.add("m-enter-done"),700)</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "@id": "https://awakingapp.com/awaking/#app", "name": "Awaking", "identifier": "6760924133", "applicationCategory": "PhotoApplication", "operatingSystem": "iOS, iPadOS", "inLanguage": ["zh-Hans", "en"], "description": "Borrow color and tone from a reference photo with Awaking, adjust their strength, and refine masks, brushes, layers, and composition. See actual exports, iPhone and Duo interfaces, and practical guides.", "url": "https://awakingapp.com/awaking/en/", "downloadUrl": "https://apps.apple.com/us/app/id6760924133"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://awakingapp.com/awaking/#app","name":"Awaking","identifier":"6760924133","applicationCategory":"PhotoApplication","operatingSystem":"iOS, iPadOS, macOS","inLanguage":["zh-Hans","en"],"description":"Edit photos on iPhone, iPhone Duo, iPad and Mac. Match the colors of a reference, set the strength and refine your work with masks and layers.","url":"https://awakingapp.com/awaking/en/","downloadUrl":"https://awakingapp.com/awaking/en/#download"}</script>
+  <meta name="theme-color" content="#07080a">
+  <link rel="icon" href="../assets/app-icon-192.png">
+  <link rel="apple-touch-icon" href="../assets/app-icon-192.png">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/newsreader-italic-variable.woff2" crossorigin>
+  <link rel="stylesheet" href="../shared/brand.css">
+  <link rel="stylesheet" href="../shared/home-v3.css?v=20261216">
+  <script src="../shared/home-v2.js?v=20261216" defer></script>
+  <script src="../shared/showcase.js" defer></script>
 </head>
-<body class="marketing-home">
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-  <header class="site-header page-shell">
-    <a class="brand" href="#top" aria-label="Awaking home"><img src="../assets/app-icon.webp" alt="" width="32" height="32" /><span>Awaking</span></a>
-    <nav class="desktop-nav" aria-label="Main navigation"><a class="m-link m-link--bare" href="./guides/reference-color-matching/#case">Color matching</a><a class="m-link m-link--bare" href="#devices">More room</a><a class="m-link m-link--bare" href="#craft">Editing tools</a><a class="m-link m-link--bare" href="#guides">Guides</a><a class="m-link m-link--bare" href="../zh/" lang="zh-Hans">简体中文</a><a class="btn btn--primary button button-small" href="https://apps.apple.com/us/app/id6760924133">View on the App Store</a></nav>
-    <details class="mobile-nav"><summary>Menu</summary><nav aria-label="Mobile navigation"><a class="m-link m-link--bare" href="./guides/reference-color-matching/#case">Color matching</a><a class="m-link m-link--bare" href="#devices">More room</a><a class="m-link m-link--bare" href="#craft">Editing tools</a><a class="m-link m-link--bare" href="#guides">Guides</a><a class="m-link m-link--bare" href="./support.html">Support</a><a class="m-link m-link--bare" href="../zh/" lang="zh-Hans">简体中文</a><a class="btn btn--primary button" href="https://apps.apple.com/us/app/id6760924133">View on the App Store</a></nav></details>
+<body class="home" id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="masthead">
+    <div class="shell">
+      <a class="brand" href="#top" aria-label="Awaking home"><img src="../assets/app-icon.webp" width="34" height="34" alt="">Awaking</a>
+      <nav class="desktop-nav" aria-label="Main navigation"><a href="#match">Color match</a><a href="#local">Masks</a><a href="#craft">Tools</a><a href="#devices">Devices</a><a href="#guides">Guides</a><a href="./support.html">Support</a></nav>
+      <a class="language" lang="zh-CN" href="../zh/" aria-label="简体中文">简中</a>
+      <a class="download-link" href="#download">Download<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <details class="mobile-nav">
+        <summary aria-label="Menu"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M2 8h20M2 16h20"/></svg></summary>
+        <nav aria-label="Mobile navigation"><a href="#match">Color match</a><a href="#local">Masks</a><a href="#craft">Tools</a><a href="#devices">Devices</a><a href="#guides">Guides</a><a href="./support.html">Support</a><a href="../zh/" lang="zh-CN">简体中文</a></nav>
+      </details>
+    </div>
   </header>
-  <noscript><style>.marketing-home [role="tabpanel"][hidden] { display: block !important; } .marketing-home [role="tablist"] { display: none; } .local-panel + .local-panel { margin-top: 40px; }</style></noscript>
   <main id="main-content" tabindex="-1">
-    <section class="hero" data-enter id="top" aria-labelledby="hero-title">
-      <picture class="hero-media" data-enter-media aria-hidden="true">
-        <source media="(max-width: 700px)" srcset="../assets/site-v2/hero-coast-mobile.webp" />
-        <img src="../assets/site-v2/hero-coast.webp" alt="" width="1536" height="1024" fetchpriority="high" decoding="async" />
-      </picture>
-      <div class="hero-shade" aria-hidden="true"></div>
-      <div class="hero-content page-shell">
-        <div class="hero-heading"><p class="hero-category">Reference color matching & photo editing</p><h1 id="hero-title">Shape the photo.<br />Keep it yours.</h1></div>
-        <div class="hero-message"><p>Borrow color and tone from a reference photo, adjust the strength, then refine your edit with masks and layers.</p><div class="hero-actions"><a class="btn btn--primary button button-light" href="https://apps.apple.com/app/id6760924133" target="_blank" rel="noopener noreferrer">View on the App Store<svg class="m-arrow" viewBox="0 0 24 24" aria-hidden="true"><path class="m-arrow__stem" d="M5 12h14" /><path class="m-arrow__head" d="m13 6 6 6-6 6" /></svg><span class="sr-only">, opens the App Store in a new window</span></a><a class="text-link m-link" href="./guides/reference-color-matching/#case">See a real color match<svg class="m-arrow" viewBox="0 0 24 24" aria-hidden="true"><path class="m-arrow__stem" d="M5 12h14" /><path class="m-arrow__head" d="m13 6 6 6-6 6" /></svg></a></div></div>
+    <section class="hero" data-slide="0" aria-labelledby="hero-title">
+      <div class="covers" aria-hidden="true">
+        <img src="../assets/site-v2/work-portrait.webp" width="1536" height="1024" alt="" fetchpriority="high">
+        <img src="../assets/site-v2/hero-coast.webp" width="1536" height="1024" alt="" fetchpriority="low">
+        <img src="../assets/site-v2/work-night.webp" width="1536" height="1024" alt="" fetchpriority="low">
       </div>
-      <div class="hero-bottom page-shell"><p>Photo editor for Apple platforms</p><p>iPhone · iPad</p></div>
+      <div class="shell hero-inner">
+        <div class="intro">
+          <p class="category">Color matching　 /　 Photo editing</p>
+          <h1 id="hero-title">Awaking</h1>
+          <p class="tagline">Bring the colors you love to your photos.</p>
+          <a class="text-link" href="#match">See the difference<svg aria-hidden="true" class="icon side" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+          <div class="device-row preview-links">
+          <a data-preview="iphone" href="../assets/site-v4/feature-filters-en.webp" aria-label="Preview iPhone"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><rect x="6" y="1.5" width="12" height="21" rx="3"/><path d="M11 4h2m-3 16h4"/></svg>iPhone</a>
+          <a data-preview="duo" href="../assets/site-v4/responsive/duo-local-masks-en-1440.webp" aria-label="Preview iPhone Duo"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><rect x="1" y="4" width="22" height="16" rx="2.5"/><path d="M12 4v16"/></svg>iPhone Duo</a>
+          <a data-preview="ipad" href="../assets/site-v5/ipad-en.webp" aria-label="Preview iPad"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="1.5" width="16" height="21" rx="2.5"/><path d="M10 20h4"/></svg>iPad</a>
+          <a data-preview="mac" href="../assets/site-v5/mac-en.webp" aria-label="Preview Mac"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><rect x="1" y="3" width="22" height="15" rx="2"/><path d="M12 18v3m-5 0h10"/></svg>Mac</a>
+        </div>
+        </div>
+        <div class="hero-base">
+          <div class="palette" aria-live="polite"><span class="colors"></span><span data-tone>Oxblood & warm gray</span><span hidden data-tone>Gold & ocean blue</span><span hidden data-tone>Indigo & amber</span></div>
+          <div class="switcher" hidden><i>01 / 03</i><button aria-label="Previous cover"><svg aria-hidden="true" class="icon side" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button><button aria-label="Next cover"><svg aria-hidden="true" class="icon side" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button></div>
+        </div>
+      </div>
     </section>
-    <div class="hero-facts page-shell"><span>iPhone · iPad</span><span>iPhone Duo support</span><span>On-device processing</span><span>No account required</span></div>
 
-    <section class="device-section section-space page-shell" id="devices" aria-labelledby="devices-title"><div class="device-layout"><div class="device-copy"><h2 id="devices-title">Unfold Duo for<br />side-by-side editing.</h2><p>Keep your photo in view as you adjust it. Unfold Duo for side-by-side editing in landscape; turn to portrait for controls below, with your edit preserved.</p><div class="device-notes"><span>Folded: portrait editing</span><span>Unfolded: side by side or below</span></div></div><figure class="wide-screen"><img src="../assets/site-v4/responsive/duo-framed-en-600.webp" srcset="../assets/site-v4/responsive/duo-framed-en-600.webp 600w, ../assets/site-v4/responsive/duo-framed-en-1200.webp 1200w" sizes="(max-width: 560px) calc(100vw - 40px), 520px" alt="Real color matching on an unfolded Duo" width="600" height="431" loading="lazy" decoding="async" /></figure></div><div class="inspiration-band" id="works"><div class="inspiration-copy"><h3>Find a direction in the photos.</h3><p>Bold color in the sun, flags in the breeze, or flowers by a window. Borrow a feeling, then judge it on your own photo.</p><p class="asset-note">Photographs for color inspiration. See the <a class="m-link m-link--bare" href="./guides/reference-color-matching/#case">color-matching guide</a> for an actual edit.</p></div><div class="inspiration-grid"><figure><img src="../assets/site-v4/responsive/inspiration-color-architecture-288.webp" srcset="../assets/site-v4/responsive/inspiration-color-architecture-288.webp 288w, ../assets/site-v4/responsive/inspiration-color-architecture-576.webp 576w, ../assets/site-v4/inspiration-color-architecture.webp 1024w" sizes="(max-width: 480px) calc((100vw - 60px) / 3), 140px" alt="Color in the sun" width="1024" height="1536" loading="lazy" decoding="async" /></figure><figure><img src="../assets/site-v4/responsive/inspiration-summer-flags-288.webp" srcset="../assets/site-v4/responsive/inspiration-summer-flags-288.webp 288w, ../assets/site-v4/responsive/inspiration-summer-flags-576.webp 576w, ../assets/site-v4/inspiration-summer-flags.webp 1024w" sizes="(max-width: 480px) calc((100vw - 60px) / 3), 140px" alt="Flags against blue" width="1024" height="1536" loading="lazy" decoding="async" /></figure><figure><img src="../assets/site-v4/responsive/inspiration-window-flowers-288.webp" srcset="../assets/site-v4/responsive/inspiration-window-flowers-288.webp 288w, ../assets/site-v4/responsive/inspiration-window-flowers-576.webp 576w, ../assets/site-v4/inspiration-window-flowers.webp 1024w" sizes="(max-width: 480px) calc((100vw - 60px) / 3), 140px" alt="Flowers by the window" width="1024" height="1536" loading="lazy" decoding="async" /></figure></div></div></section>
+    <section id="match" class="match" aria-labelledby="match-title">
+      <div class="shell">
+        <div class="section-bar"><p class="chapter"><i>01</i>Color matching</p><a class="text-link" href="./guides/reference-color-matching/">View guide<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+        <div class="match-layout">
+          <div class="match-copy" id="works">
+            <h2 id="match-title">Borrow a pool’s teal<br>for the open sea.</h2>
+            <p>Choose a reference and adjust the strength.</p>
+            <a class="reference" href="../assets/site-v4/match-reference.webp" data-preview="reference" data-title="Pool reference">
+              <img width="682" height="1024" src="../assets/site-v4/match-reference.webp" alt="A pale building and a teal pool" loading="lazy">
+              <span>Reference<span class="colors"></span></span>
+            </a>
+            <a class="inspire" href="./guides/reference-color-matching/#inspiration">More palettes ↗</a>
+          </div>
+          <div class="proof">
+            <div data-photo-comparison class="home-compare">
+              <figure><img width="1024" height="768" src="../assets/site-v4/match-result.webp" alt="The edited beach with teal water and pale peach sand" loading="lazy"><figcaption>After</figcaption></figure>
+              <figure><img width="1024" height="768" src="../assets/site-v4/match-original.webp" alt="The original beach photo" loading="lazy"><figcaption>Before</figcaption></figure>
+              <span class="comparison-divider" hidden aria-hidden="true"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="m9 7-5 5 5 5m6-10 5 5-5 5"/></svg></span>
+              <div class="comparison-controls" hidden>
+                <input type="range" min="0" max="100" value="61" id="comparison-range" aria-label="Drag or use arrow keys to compare the edit">
+                <output id="comparison-value" class="sr-only" for="comparison-range">61%</output>
+              </div>
+            </div>
+            <div class="compare-caption"><span>After</span><span>Drag to compare</span><span>Before</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <section class="local-study section-space" id="craft" aria-labelledby="craft-title"><div class="page-shell"><div class="section-intro"><h2 id="craft-title">From the whole look<br />to the smallest detail.</h2><p>Select an area, stack filters, start with a look, and organize your adjustments in layers.</p></div><div class="feature-gallery"><section class="feature-exhibit feature-exhibit-primary" id="panel-local"><figure class="interface-panel"><a class="interface-link card card--open" href="../assets/site-v3/editor-local-en.webp" target="_blank" rel="noopener noreferrer" aria-label="View full interface: local adjustments (opens in a new window)"><div class="editor-phone panel"><div class="editor-phone-screen"><img class="editor-phone-image" src="../assets/site-v4/responsive/editor-local-en-320.webp" srcset="../assets/site-v4/responsive/editor-local-en-320.webp 320w, ../assets/site-v4/responsive/editor-local-en-640.webp 640w, ../assets/site-v3/editor-local-en.webp 1206w" sizes="(max-width: 480px) 120px, (max-width: 820px) 138px, 160px" alt="Awaking local-editing interface example" width="1206" height="2622" loading="lazy" decoding="async" /></div><img class="editor-phone-shell" src="../assets/site-v4/responsive/iphone-16-pro-black-titanium-portrait-280.webp" srcset="../assets/site-v4/responsive/iphone-16-pro-black-titanium-portrait-280.webp 280w, ../assets/site-v4/responsive/iphone-16-pro-black-titanium-portrait-560.webp 560w" sizes="(max-width: 480px) 140px, (max-width: 820px) 160px, 185px" alt="" aria-hidden="true" width="1406" height="2822" loading="lazy" decoding="async" /></div></a></figure><div class="feature-copy"><h3>Place the change<br />where it belongs.</h3><p>Use a mask to adjust only the selected area.</p><a class="text-link m-link" href="./guides/local-photo-adjustments/">Explore local photo adjustments</a><a class="text-link m-link interface-detail" href="../assets/site-v3/editor-local-en.webp" target="_blank" rel="noopener noreferrer">View full interface<span class="sr-only">, opens in a new window</span></a></div></section><div class="feature-gallery-more"><section class="feature-exhibit" id="panel-filters"><figure class="interface-panel"><a class="interface-link card card--open" href="../assets/site-v4/feature-filters-en.webp" target="_blank" rel="noopener noreferrer" aria-label="View full interface: filter stacking (opens in a new window)"><div class="editor-phone panel"><div class="editor-phone-screen"><img class="editor-phone-image" src="../assets/site-v4/responsive/feature-filters-en-320.webp" srcset="../assets/site-v4/responsive/feature-filters-en-320.webp 320w, ../assets/site-v4/responsive/feature-filters-en-640.webp 640w, ../assets/site-v4/feature-filters-en.webp 1206w" sizes="(max-width: 480px) 120px, (max-width: 820px) 138px, 160px" alt="Awaking filter-stacking interface example" width="1206" height="2622" loading="lazy" decoding="async" /></div><img class="editor-phone-shell" src="../assets/site-v4/responsive/iphone-16-pro-black-titanium-portrait-280.webp" srcset="../assets/site-v4/responsive/iphone-16-pro-black-titanium-portrait-280.webp 280w, ../assets/site-v4/responsive/iphone-16-pro-black-titanium-portrait-560.webp 560w" sizes="(max-width: 480px) 140px, (max-width: 820px) 160px, 185px" alt="" aria-hidden="true" width="1406" height="2822" loading="lazy" decoding="async" /></div></a></figure><div class="feature-copy"><h3>Build the feeling<br />this photo needs.</h3><p>Stack filters and adjust each one’s strength.</p><a class="text-link m-link interface-detail" href="../assets/site-v4/feature-filters-en.webp" target="_blank" rel="noopener noreferrer">View full interface<span class="sr-only">, opens in a new window</span></a></div></section><section class="feature-exhibit" id="panel-presets"><figure class="interface-panel"><a class="interface-link card card--open" href="../assets/site-v4/feature-presets-en.webp" target="_blank" rel="noopener noreferrer" aria-label="View full interface: looks (opens in a new window)"><div class="editor-phone panel"><div class="editor-phone-screen"><img class="editor-phone-image" src="../assets/site-v4/responsive/feature-presets-en-320.webp" srcset="../assets/site-v4/responsive/feature-presets-en-320.webp 320w, ../assets/site-v4/responsive/feature-presets-en-640.webp 640w, ../assets/site-v4/feature-presets-en.webp 1206w" sizes="(max-width: 480px) 120px, (max-width: 820px) 138px, 160px" alt="Awaking looks interface example" width="1206" height="2622" loading="lazy" decoding="async" /></div><img class="editor-phone-shell" src="../assets/site-v4/responsive/iphone-16-pro-black-titanium-portrait-280.webp" srcset="../assets/site-v4/responsive/iphone-16-pro-black-titanium-portrait-280.webp 280w, ../assets/site-v4/responsive/iphone-16-pro-black-titanium-portrait-560.webp 560w" sizes="(max-width: 480px) 140px, (max-width: 820px) 160px, 185px" alt="" aria-hidden="true" width="1406" height="2822" loading="lazy" decoding="async" /></div></a></figure><div class="feature-copy"><h3>A starting look<br />you can keep shaping.</h3><p>Start with a look, then tune it for your photo.</p><a class="text-link m-link interface-detail" href="../assets/site-v4/feature-presets-en.webp" target="_blank" rel="noopener noreferrer">View full interface<span class="sr-only">, opens in a new window</span></a></div></section><section class="feature-exhibit" id="panel-layers"><figure class="interface-panel"><a class="interface-link card card--open" href="../assets/site-v4/feature-layers-en.webp" target="_blank" rel="noopener noreferrer" aria-label="View full interface: layers (opens in a new window)"><div class="editor-phone panel"><div class="editor-phone-screen"><img class="editor-phone-image" src="../assets/site-v4/responsive/feature-layers-en-320.webp" srcset="../assets/site-v4/responsive/feature-layers-en-320.webp 320w, ../assets/site-v4/responsive/feature-layers-en-640.webp 640w, ../assets/site-v4/feature-layers-en.webp 1206w" sizes="(max-width: 480px) 120px, (max-width: 820px) 138px, 160px" alt="Awaking layer-management interface example" width="1206" height="2622" loading="lazy" decoding="async" /></div><img class="editor-phone-shell" src="../assets/site-v4/responsive/iphone-16-pro-black-titanium-portrait-280.webp" srcset="../assets/site-v4/responsive/iphone-16-pro-black-titanium-portrait-280.webp 280w, ../assets/site-v4/responsive/iphone-16-pro-black-titanium-portrait-560.webp 560w" sizes="(max-width: 480px) 140px, (max-width: 820px) 160px, 185px" alt="" aria-hidden="true" width="1406" height="2822" loading="lazy" decoding="async" /></div></a></figure><div class="feature-copy"><h3>Keep every change<br />clear and organized.</h3><p>Review your adjustments in layers and keep editing.</p><a class="text-link m-link interface-detail" href="../assets/site-v4/feature-layers-en.webp" target="_blank" rel="noopener noreferrer">View full interface<span class="sr-only">, opens in a new window</span></a></div></section></div></div></div></section>
+    <section id="local" class="local" aria-labelledby="local-title">
+      <div class="shell">
+        <div class="section-bar"><p class="chapter"><i>02</i>Local editing</p><a class="text-link" href="./guides/local-photo-adjustments/">View guide<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+        <div class="local-layout">
+          <a class="local-image" href="../assets/site-v4/responsive/duo-local-masks-en-1440.webp" data-preview="duo"><img width="1440" height="1035" src="../assets/site-v4/responsive/duo-local-masks-en-1440.webp" srcset="../assets/site-v4/responsive/duo-local-masks-en-720.webp 720w, ../assets/site-v4/responsive/duo-local-masks-en-1440.webp 1440w" sizes="(max-width: 840px) 92vw, 58vw" alt="Enlarge the mask workspace on iPhone Duo" loading="lazy"></a>
+          <div class="local-copy"><h2 id="local-title">Keep color <br>just here.</h2>
+            <p>Frame the building and the pool with a mask. Let the rest fade to black and white.</p></div>
+          <div class="duo-note"><h3>iPhone Duo</h3><p>Unfold to see tools beside the photo. Turn upright and keep editing with the controls below.</p></div>
+        </div>
+      </div>
+    </section>
 
+    <section id="craft" class="craft" aria-label="Editing tools">
+      <div class="shell section-bar"><p class="chapter"><i>03</i>Editing tools</p><span>Select a photo to explore</span></div>
+      <div class="gallery" id="craft-title">
+        <article class="work filter" id="panel-filters">
+          <img src="../assets/site-v5/filter.webp" alt="" loading="lazy">
+          <h3><button type="button" aria-expanded="true" aria-controls="detail-filters"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><circle cx="8" cy="9" r="7"/><circle cx="16" cy="9" r="7"/><circle cx="12" cy="16" r="7"/></svg><span>Filters</span></button></h3>
+          <div class="work-detail" id="detail-filters"><i lang="en">Filters</i><p>Combine two filters and adjust each one separately.</p>
+            <a class="text-link" data-preview="tool" data-title="Filters" href="../assets/site-v4/feature-filters-en.webp">See the editor<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+        </article>
+        <article class="work preset" id="panel-presets">
+          <img src="../assets/site-v5/preset.webp" alt="" loading="lazy">
+          <h3><button type="button" aria-expanded="false" aria-controls="detail-presets"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="2" width="8" height="8" rx="2"/><rect x="14" y="2" width="8" height="8" rx="2"/><rect x="2" y="14" width="8" height="8" rx="2"/><rect x="14" y="14" width="8" height="8" rx="2"/></svg><span>Presets</span></button></h3>
+          <div class="work-detail" id="detail-presets"><i lang="en">Presets</i><p>Compare soft haze, direct flash and film grain on the same portrait.</p>
+            <a class="text-link" data-preview="tool" data-title="Presets" href="../assets/site-v4/feature-presets-en.webp">See the editor<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+        </article>
+        <article class="work mask" id="panel-local">
+          <img src="../assets/site-v5/mask.webp" alt="" loading="lazy">
+          <h3><button type="button" aria-expanded="false" aria-controls="detail-local"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10" stroke-dasharray="2 3"/><path d="M12 5a7 7 0 0 0 0 14Z" fill="currentColor"/></svg><span>Mask</span></button></h3>
+          <div class="work-detail" id="detail-local"><i lang="en">Masks</i><p>Keep the dress in color beyond the edge of a black-and-white mask.</p>
+            <a class="text-link" data-preview="tool" data-title="Mask" href="../assets/site-v3/editor-local-en.webp">See the editor<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+        </article>
+        <article class="work layer" id="panel-layers">
+          <img src="../assets/site-v5/layer.webp" alt="" loading="lazy">
+          <h3><button type="button" aria-expanded="false" aria-controls="detail-layers"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="m1 8 11-6 11 6-11 6zM1 12l11 6 11-6M1 16l11 6 11-6"/></svg><span>Layers</span></button></h3>
+          <div class="work-detail" id="detail-layers"><i lang="en">Layers</i><p>Place a frame over your photo, then draw on a separate layer.</p>
+            <a class="text-link" data-preview="tool" data-title="Layers" href="../assets/site-v4/feature-layers-en.webp">See the editor<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </section>
 
-    <section class="guide-section section-space page-shell" id="guides" aria-labelledby="guides-title"><div class="section-intro"><h2 id="guides-title">Photo guides for<br />your next edit.</h2><p>Choose a reference, judge the result, and refine an area. Give each step a clear purpose.</p></div><div class="guide-list"><article><h3><a href="./guides/reference-color-matching/">How to match photo colors to a reference</a></h3><p>Choose a reference, adjust intensity, and inspect skin and tone. Understand the limits of color and light matching.</p></article><article><h3><a href="./guides/local-photo-adjustments/">How to adjust only part of a photo</a></h3><p>Place an adjustment with masks and brushes, inspect its edges, and compare it with the whole image.</p></article></div></section>
+    <section id="devices" class="devices" aria-labelledby="devices-title">
+      <div class="shell">
+        <div class="section-bar"><p class="chapter"><i>04</i>Workspaces</p><a href="#download" class="text-link">Download<svg aria-hidden="true" class="icon side" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+        <h2 id="devices-title">From palm to desktop.</h2>
+        <div class="lineup">
+          <a class="preview-mac" href="../assets/site-v5/mac-en.webp" data-preview="mac"><img loading="lazy" src="../assets/site-v5/mac-en-small.webp" alt="Enlarge Mac"></a>
+          <a class="preview-ipad" href="../assets/site-v5/ipad-en.webp" data-preview="ipad"><img loading="lazy" src="../assets/site-v5/ipad-en-small.webp" alt="Enlarge iPad"></a>
+          <a class="preview-duo" href="../assets/site-v4/responsive/duo-local-masks-en-1440.webp" data-preview="duo"><img loading="lazy" src="../assets/site-v4/responsive/duo-local-masks-en-720.webp" alt="Enlarge iPhone Duo"></a>
+          <a class="preview-iphone" href="../assets/site-v4/feature-filters-en.webp" data-preview="iphone"><img loading="lazy" src="../assets/site-v4/responsive/feature-filters-en-640.webp" alt="Enlarge iPhone"></a>
+        </div>
+        <p class="enlarge-note">Select a device to enlarge its editing workspace.</p>
+        <div class="specs">
+          <a href="../assets/site-v4/feature-filters-en.webp" data-preview="iphone" data-device="iphone">
+            <h3><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><rect x="6" y="1.5" width="12" height="21" rx="3"/><path d="M11 4h2m-3 16h4"/></svg>iPhone<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></h3><p>Switch filters below your photo and drag to set the strength.</p>
+          </a>
+          <a href="../assets/site-v4/responsive/duo-local-masks-en-1440.webp" data-preview="duo" data-device="duo">
+            <h3><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><rect x="1" y="4" width="22" height="16" rx="2.5"/><path d="M12 4v16"/></svg>iPhone Duo<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></h3><p>Unfold for side-by-side editing. Turn upright to move tools below the photo.</p>
+          </a>
+          <a href="../assets/site-v5/ipad-en.webp" data-preview="ipad" data-device="ipad">
+            <h3><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="1.5" width="16" height="21" rx="2.5"/><path d="M10 20h4"/></svg>iPad<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></h3><p>Inspect the details on a large canvas and compare filters in the sidebar.</p>
+          </a>
+          <a href="../assets/site-v5/mac-en.webp" data-preview="mac" data-device="mac">
+            <h3><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><rect x="1" y="3" width="22" height="15" rx="2"/><path d="M12 18v3m-5 0h10"/></svg>Mac<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></h3><p>Import from Finder, refine the curves and save a project to reopen later.</p>
+          </a>
+        </div>
+      </div>
+    </section>
 
+    <section id="guides" class="guides shell" aria-label="Guides">
+      <p class="chapter" id="guides-title"><i>05</i>Guides</p>
+      <div class="lessons">
+        <a href="./guides/reference-color-matching/">
+          <span class="prints"><img loading="lazy" src="../assets/site-v4/match-reference.webp" alt=""><img loading="lazy" src="../assets/site-v4/match-result.webp" alt=""></span>
+          <h3>How do I match a reference photo?</h3><svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a href="./guides/local-photo-adjustments/">
+          <span class="prints"><img loading="lazy" src="../assets/site-v3/case-original.webp" alt=""><img loading="lazy" src="../assets/site-v3/case-result.webp" alt=""></span>
+          <h3>How do I edit just part of a photo?</h3><svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+      </div>
+    </section>
 
-    <section class="download" id="download" aria-labelledby="download-title">
-      <img class="download-media" src="../assets/site-v4/responsive/work-architecture-640.webp" srcset="../assets/site-v4/responsive/work-architecture-640.webp 640w, ../assets/site-v4/responsive/work-architecture-1024.webp 1024w, ../assets/site-v2/work-architecture.webp 1536w" sizes="(max-width: 620px) 570px, 100vw" alt="" width="1536" height="1024" loading="lazy" decoding="async" aria-hidden="true" />
-      <div class="download-shade" aria-hidden="true"></div>
-      <div class="download-content page-shell"><h2 id="download-title">Your next photo.<br />Your point of view.</h2><div><p>Available on the App Store</p><a class="btn btn--primary button button-light" href="https://apps.apple.com/app/id6760924133" target="_blank" rel="noopener noreferrer">View on the App Store<svg class="m-arrow" viewBox="0 0 24 24" aria-hidden="true"><path class="m-arrow__stem" d="M5 12h14" /><path class="m-arrow__head" d="m13 6 6 6-6 6" /></svg><span class="sr-only">, opens the App Store in a new window</span></a></div></div>
+    <section id="download" class="download" aria-labelledby="download-title">
+      <div class="shell">
+        <div class="section-bar"><p class="chapter"><i>06</i>Download</p></div>
+        <h2 id="download-title">Start your next edit<br>with a color you love.</h2>
+        <p>Choose your device to open the US App Store.</p>
+        <div class="device-row store-links">
+          <a data-download="iphone" href="https://apps.apple.com/us/app/awaking-match-color-light/id6760924133?platform=iphone" aria-label="View Awaking for iPhone on the App Store"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><rect x="6" y="1.5" width="12" height="21" rx="3"/><path d="M11 4h2m-3 16h4"/></svg>iPhone<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <a data-download="duo" href="https://apps.apple.com/us/app/awaking-match-color-light/id6760924133?platform=iphone" aria-label="View Awaking for iPhone Duo on the App Store"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><rect x="1" y="4" width="22" height="16" rx="2.5"/><path d="M12 4v16"/></svg>iPhone Duo<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <a data-download="ipad" href="https://apps.apple.com/us/app/awaking-match-color-light/id6760924133?platform=ipad" aria-label="View Awaking for iPad on the App Store"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="1.5" width="16" height="21" rx="2.5"/><path d="M10 20h4"/></svg>iPad<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <a data-download="mac" href="https://apps.apple.com/us/app/awaking-match-color-light/id6760924133?platform=mac" aria-label="View Awaking for Mac on the App Store"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><rect x="1" y="3" width="22" height="15" rx="2"/><path d="M12 18v3m-5 0h10"/></svg>Mac<svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </div>
+        <a class="alternate-store" href="../zh/#download">Mainland China downloads ↗</a>
+        <div class="download-base"><span class="colors"></span><a href="#top" aria-label="Back to top"><svg aria-hidden="true" class="icon side" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+      </div>
     </section>
   </main>
-  <footer class="site-footer page-shell"><a class="brand" href="#top"><img src="../assets/app-icon.webp" alt="" width="32" height="32" /><span>Awaking</span></a><nav aria-label="Footer navigation"><a class="m-link m-link--bare" href="./support.html">Support</a><a class="m-link m-link--bare" href="./privacy-policy.html">Privacy</a><a class="m-link m-link--bare" href="./terms-of-service.html">Terms</a><a class="m-link m-link--bare" href="../zh/" lang="zh-Hans">简体中文</a></nav><p>© 2026 Awaking</p><p class="asset-credits">Opening and closing photographs are AI brand imagery; inspiration photos are licensed; interfaces are captured in the App.</p></footer>
-  <script type="module" src="../assets/vendor/taste-motion/motion.js"></script>
-  <script src="../shared/home-v2.js?v=20261118-taste" defer></script>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-bar"><h2 id="viewer-title"></h2><button aria-label="Close preview" autofocus>×</button></div>
+    <div class="viewport"><a href="../assets/site-v4/match-reference.webp" target="_blank" rel="noopener" aria-label="Open full image in a new window"><img alt=""></a></div>
+    <p class="viewer-note"></p>
+    <div class="viewer-switch"><button data-choice="iphone">iPhone</button><button data-choice="duo">iPhone Duo</button><button data-choice="ipad">iPad</button><button data-choice="mac">Mac</button></div>
+  </dialog>
+  <footer class="end">
+    <div class="shell">
+      <a class="brand" href="#top" aria-label="Awaking home"><img src="../assets/app-icon.webp" width="34" height="34" alt="">Awaking</a>
+      <nav aria-label="Footer navigation"><a href="#download">Download</a><a href="./support.html">Support</a><a href="./privacy-policy.html">Privacy</a><a href="./terms-of-service.html">Terms</a><a href="../zh/" lang="zh-CN">简体中文</a></nav>
+      <small>© 2026 Awaking</small>
+      <small>Cover and closing images are AI-generated artwork. The color match is an actual export. Gallery photos are examples. Screens show earlier versions.</small>
+    </div>
+  </footer>
 </body>
 </html>

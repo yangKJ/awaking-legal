@@ -1,12 +1,12 @@
 # Awaking 官网
 
-**把照片，调成你的表达。**
+**把喜欢的色调，带进你的照片。**
 
-Awaking 是面向 iPhone 和 iPad 的照片编辑器。借鉴参考照片的色彩与影调，按自己的照片调整强度，再用蒙版、画笔和图层精修。照片编辑在设备上完成。
+Awaking 是面向 iPhone、iPhone Duo、iPad 和 Mac 的照片编辑器。借鉴参考照片的色彩与影调，按自己的照片调整强度，再用蒙版、画笔和图层精修。照片编辑在设备上完成。
 
-[中文官网](https://awakingapp.com/awaking/zh/) · [英文官网](https://awakingapp.com/awaking/en/) · [在 App Store 查看](https://apps.apple.com/app/id6760924133)
+[中文官网](https://awakingapp.com/awaking/zh/) · [英文官网](https://awakingapp.com/awaking/en/) · [四端下载中心](https://awakingapp.com/awaking/zh/#download)
 
-![Awaking 官网首屏的海岸摄影](awaking/assets/site-v2/hero-coast.webp)
+![Awaking 官网人像封面](awaking/assets/site-v2/work-portrait.webp)
 
 ## 从一张照片开始
 
@@ -24,6 +24,13 @@ Awaking 是面向 iPhone 和 iPad 的照片编辑器。借鉴参考照片的色�
 
 ## 官网入口
 
+在首页的设备区点选对应界面可以放大查看。下载中心是直达 App Store 的独立入口。iPhone Duo 使用 iPhone 版，iPad 与 Mac 分别指向自己的商店展示页。中文页面默认中国大陆商店，英文页面默认美国商店，两处均提供另一地区的下载中心链接。
+
+| 图文指南 | 简体中文 | English |
+| --- | --- | --- |
+| 仿色 | [仿色与 Mac 示例](awaking/zh/guides/reference-color-matching/) | [Color matching](awaking/en/guides/reference-color-matching/) |
+| 局部 | [蒙版与局部精修](awaking/zh/guides/local-photo-adjustments/) | [Local adjustments](awaking/en/guides/local-photo-adjustments/) |
+
 | 页面 | 简体中文 | English |
 | --- | --- | --- |
 | 官网 | [首页](https://awakingapp.com/awaking/zh/) | [Home](https://awakingapp.com/awaking/en/) |
@@ -36,7 +43,7 @@ Awaking 是面向 iPhone 和 iPad 的照片编辑器。借鉴参考照片的色�
 ## 本地维护
 
 - `awaking/zh/` 和 `awaking/en/` 各自维护首页、指南、支持、隐私和协议。语言切换应落到同一内容的译版。
-- `awaking/shared/` 存放共用样式与脚本。照片、真实界面与设备外框的出处见 [素材清单](awaking/assets/site-v4/responsive/manifest.json)。
+- `awaking/shared/` 存放共用样式与脚本。照片、真实界面与设备外框的出处见 [四端素材清单](awaking/assets/site-v5/manifest.json) 和[原有素材清单](awaking/assets/site-v4/responsive/manifest.json)。
 - `awaking/sitemap.xml` 列出 Awaking 的正式页面。新增页面时同步核对正式网址、语言替代链接、站内跳转和公开图片。
 
 在仓库根目录运行以下命令，然后打开本地的 [中文首页](http://127.0.0.1:8765/awaking/zh/) 或 [英文首页](http://127.0.0.1:8765/awaking/en/)。

@@ -17,9 +17,10 @@
 .guide-step-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: 32px; align-items: center; margin-top: 24px; }
 .guide-step-layout > * { min-width: 0; }
 .guide-illustrated-step li + li { margin-top: 12px; }
+.guide-device-figure figcaption { text-align: center; text-wrap: balance; }
 .guide-device-figure { width: min(100%, 230px); margin-inline: auto; }
 .guide-device { position: relative; width: 100%; aspect-ratio: 1406 / 2822; }
-.guide-device-screen { position: absolute; top: 3.5436%; left: 7.2546%; width: 85.7752%; height: 92.9128%; overflow: hidden; border-radius: 9% / 4.2%; background: var(--page); }
+.guide-device-screen { position: absolute; top: 3.5436%; left: 7.112%; width: 85.7752%; height: 92.9128%; overflow: hidden; border-radius: 9% / 4.2%; background: var(--night); }
 .guide-device-image { width: 100%; height: 100%; object-fit: contain; }
 .guide-device-shell { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .guide-result-image { width: 100%; height: auto; max-height: 340px; object-fit: contain; }
@@ -31,12 +32,12 @@
   .guide-photo-grid img { max-height: 320px; }
 }
 
-/* 参考照片与交互对比只在仿色专题中呈现。 */
+/* 指南中的参考照片与实际导出对比。 */
 .guide-reference-case { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.7fr); align-items: end; gap: 24px; margin-top: 24px; }
 .guide-reference-case figure { margin: 0; }
 .guide-reference-case .reference-study img { width: 100%; }
 .guide-reference-case .reference-study figcaption, .guide-reference-case .asset-note { min-height: 64px; margin: 14px 0 0; color: var(--muted); font-size: 12px; line-height: 1.65; }
-.guide-reference-case .reference-study strong { display: block; color: var(--text); font-size: 14px; font-weight: 550; }
+.guide-reference-case .reference-study strong { display: block; color: var(--white); font-size: 14px; font-weight: 550; }
 .photo-comparison { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .photo-comparison img { width: 100%; }
 .photo-comparison figcaption { margin-top: 8px; }
@@ -65,3 +66,23 @@
   .guide-reference-case .reference-study figcaption, .guide-reference-case .asset-note { min-height: 0; }
   .guide-reference-case .reference-study figcaption { margin: 0; }
 }
+
+.guide-print { justify-self: center; width: min(100%, 236px); padding: 11px; background: var(--paper); transform: rotate(5deg); box-shadow: 4px 10px 26px #09252429; }
+.guide-print img { width: 100%; aspect-ratio: 2/3; object-fit: cover; object-position: center 36%; }
+.guide-print .colors { display: block; width: 50%; height: 10px; margin: 14px 0 4px auto; background: linear-gradient(90deg,#0c6060 20%,#489d9b 20% 40%,#a5c3c7 40% 60%,#c9aaa0 60% 80%,#e5dee0 80%); }
+.guide-print:has([src*="case-result"]) .colors { background: linear-gradient(90deg,#283a42 20%,#679caa 20% 40%,#adbac2 40% 60%,#d9b497 60% 80%,#ca652c 80%); }
+.guide-back { color: var(--accent); font-size: 15px; text-decoration: none; }
+.guide-back:hover { text-decoration: underline; }
+.guide-page .document-hero { border-bottom: 1px solid var(--line); margin-bottom: clamp(40px,5vw,80px); }
+.guide-page .comparison-grip { background: #10131b; }
+.guide-page .guide-device-figure { justify-self: center; }
+.guide-page .asset-note { color: var(--muted); font-size: 13px; }
+.guide-page .guide-illustrated-step + .guide-illustrated-step { margin-top: 22px; }
+@media (max-width: 760px) {
+  .guide-print { width: min(65%, 190px); padding: 8px; }
+  .guide-print img { aspect-ratio: 5/4; }
+  .guide-page .document-hero { padding-bottom: 44px; }
+}
+.inspiration { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(8px, 1.5vw, 24px); margin-top: 24px; }
+.inspiration a { cursor: zoom-in; }
+.inspiration img { width: 100%; }
