@@ -13,16 +13,30 @@ const crypto = require('node:crypto');
 const root = path.resolve(__dirname, '..', 'awaking');
 const manifestPath = path.join(root, 'assets/site-v5/manifest.json');
 const locales = ['zh', 'en'];
-const pages = ['', 'privacy-policy.html', 'support.html', 'terms-of-service.html', 'guides/local-photo-adjustments/index.html', 'guides/reference-color-matching/index.html'];
+const pages = ['', 'privacy-policy.html', 'support.html', 'terms-of-service.html', 'guides/local-photo-adjustments/index.html', 'guides/reference-color-matching/index.html', 'stories/light-and-color/index.html'];
 const htmlFiles = locales.flatMap(locale => pages.map(page => path.join(root, locale, page || 'index.html')));
 const read = file => fs.readFileSync(file, 'utf8');
 const attrs = (html, name) => [...html.matchAll(new RegExp(`${name}\\s*=\\s*["']([^"']+)["']`, 'gi'))].map(m => m[1]);
 const localURL = value => !/^(?:[a-z][a-z0-9+.-]*:|\/\/|data:|mailto:|tel:|javascript:)/i.test(value);
 const ids = html => new Set([...html.matchAll(/\bid\s*=\s*["']([^"']+)["']/gi), ...html.matchAll(/\bname\s*=\s*["']([^"']+)["']/gi)].map(m => m[1]));
 
-test('两语言共 12 份正式 HTML 存在', () => {
-  assert.equal(htmlFiles.length, 12);
+test('两语言共 14 份正式 HTML 存在', () => {
+  assert.equal(htmlFiles.length, 14);
   for (const file of htmlFiles) assert.ok(fs.existsSync(file), file);
+});
+
+test('光色专题保留两种语言、直达编辑和未安装时的下载入口', () => {
+  for (const locale of locales) {
+    const story = 'stories/light-and-color/';
+    const html = read(path.join(root, locale, story, 'index.html'));
+    const canonical = 'https://awakingapp.com/awaking/' + locale + '/' + story;
+    assert.ok(attrs(read(path.join(root, locale, 'index.html')), 'href').includes('./' + story));
+    assert.ok(read(path.join(root, 'sitemap.xml')).includes('<loc>' + canonical + '</loc>'));
+    assert.ok(html.includes('rel="canonical" href="' + canonical + '"'));
+    assert.ok(attrs(html, 'href').includes('awaking-photo://event/light-and-color'));
+    assert.ok(attrs(html, 'href').some(url => url.endsWith('/app/id6760924133?eventid=6849290198')));
+    assert.ok(attrs(html, 'href').includes('https://apps.apple.com/' + (locale === 'zh' ? 'cn' : 'us') + '/app/id6760924133'));
+  }
 });
 
 test('本地链接、资源与锚点均可解析', () => {

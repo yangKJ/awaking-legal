@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://awakingapp.com/awaking/zh/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://awakingapp.com/awaking/zh/support.html</loc>
@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://awakingapp.com/awaking/en/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://awakingapp.com/awaking/en/support.html</loc>
@@ -43,5 +43,13 @@
   <url>
     <loc>https://awakingapp.com/awaking/en/guides/local-photo-adjustments/</loc>
     <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://awakingapp.com/awaking/zh/stories/light-and-color/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://awakingapp.com/awaking/en/stories/light-and-color/</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
 </urlset>
